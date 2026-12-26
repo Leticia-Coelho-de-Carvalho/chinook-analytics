@@ -1,8 +1,6 @@
-
-Requirements
- · TXT
-streamlit>=1.50
-pandas>=2.2
+streamlit>=1.40.0
+pandas>=2.2.0
 numpy
-plotly>=5.20
+plotly>=5.20.0
+
  
